@@ -102,4 +102,3 @@ if st.session_state.get("is_ended", False):
 
 st.divider()
 st.write("นางสาวพรรวินท์ ปัญญา  เลขที่26 ม.4/14")
-
